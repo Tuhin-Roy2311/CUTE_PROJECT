@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>For My Lady ❤️</title>
+    <link rel="stylesheet" href="style.css">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@700&family=Poppins:wght@300;400;600&family=Hind+Siliguri:wght@500&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Loading Screen -->
+    <div id="loading-screen">
+        <div class="heart-loader">❤️</div>
+        <p>Preparing something special...</p>
+    </div>
+
+    <!-- Music Controls -->
+    <div id="music-controls" class="glass">
+        <span id="music-icon">🔇</span>
+        <span class="music-text">Music</span>
+    </div>
+
+    <!-- Background Particle Canvas -->
+    <div id="particle-container"></div>
+
+    <!-- Page 1: Sunrise -->
+    <section id="page1" class="page active sunrise">
+        <div class="content-box glass fade-in-up">
+            <h1 class="script-font pulse-text">Good Morning ❤️</h1>
+            <p class="sans-font">I made something special just for you...</p>
+            <button class="continue-btn" onclick="nextPage(2)">Continue <span>✨</span></button>
+        </div>
+    </section>
+
+    <!-- Page 2: Pastel Garden -->
+    <section id="page2" class="page garden">
+        <div id="flower-container"></div>
+        <div class="content-box glass fade-in-up" style="z-index: 10;">
+            <h1 class="script-font bounce-text">Hey Sweetie 🌸 Flowers for My Lady</h1>
+            <p class="sans-font subtitle">Tap anywhere to plant more love!</p>
+            <button class="continue-btn mt-2" onclick="nextPage(3)">Continue <span>💖</span></button>
+        </div>
+    </section>
+
+    <!-- Page 3: Neon Gym -->
+    <section id="page3" class="page neon">
+        <div class="floating-items">
+            <span class="float-emoji">💪</span>
+            <span class="float-emoji">🥊</span>
+            <span class="float-emoji">❤️</span>
+            <span class="float-emoji">⚡</span>
+        </div>
+        <div class="content-box dark-glass zoom-in">
+            <h1 class="neon-text">LET'S GET PHYSICAL 💪❤️</h1>
+            <button class="continue-btn neon-btn" onclick="nextPage(4)">Continue <span>🔥</span></button>
+        </div>
+    </section>
+
+    <!-- Page 4: Cartoon Boxing -->
+    <section id="page4" class="page cartoon">
+        <div class="arena">
+            <div class="fighters-container">
+                <!-- Fighter 1 (Left) -->
+                <div id="fighter1" class="chibi">
+                    <div class="head">👧🏻</div>
+                    <div class="body-stick pink-stick"></div>
+                    <div class="arm left-arm">🥊</div>
+                    <div class="arm right-arm">🥊</div>
+                </div>
+                <!-- Fighter 2 (Right) -->
+                <div id="fighter2" class="chibi">
+                    <div class="head">👦🏻</div>
+                    <div class="body-stick blue-stick"></div>
+                    <div class="arm left-arm">🥊</div>
+                    <div class="arm right-arm">🥊</div>
+                </div>
+                <div id="fight-effects"></div>
+            </div>
+            
+            <div id="fight-ui" class="content-box glass fade-in-up">
+                <button id="start-fight-btn" class="action-btn">🥊 Start Fight</button>
+                <div id="fight-result" class="hidden">
+                    <h2 class="script-font gold-text">Nobody wins... Love always does ❤️</h2>
+                    <button class="continue-btn mt-2" onclick="nextPage(5)">Continue <span>🥰</span></button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Page 5: Dreamy Night -->
+    <section id="page5" class="page dreamy">
+        <div class="moon"></div>
+        <div class="stars-container"></div>
+        <div class="fireflies-container"></div>
+        <div class="content-box dark-glass fade-in-up">
+            <h1 class="script-font glow-text">Let's promise to always stay this physical...</h1>
+            <p class="sans-font light-text">Whether it's hugs, playful fights, holding hands, cuddles, dancing in the kitchen, or simply being together ❤️</p>
+            
+            <div class="hands-joining">
+                <div class="hand left-hand">🤲🏻</div>
+                <div class="hand right-hand">🤲🏽</div>
+                <div class="heart-burst hidden">❤️</div>
+            </div>
+
+            <button class="continue-btn mt-2" onclick="nextPage(6)">Continue <span>🌙</span></button>
+        </div>
+    </section>
+
+    <!-- Page 6: Final Starry Night -->
+    <section id="page6" class="page starry">
+        <div class="stars-container final-stars"></div>
+        <div class="content-box dark-glass fade-in-up" id="final-card">
+            <!-- Bengali Typewriter Text -->
+            <h1 id="typewriter-text" class="bengali-font"></h1>
+            <h2 class="sans-font mt-2 fade-in hidden" id="forever-text">❤️ Forever? ❤️</h2>
+            
+            <div class="button-group hidden" id="final-buttons">
+                <button class="action-btn" onclick="triggerFinale()">❤️ Yes</button>
+                <button class="action-btn obviously-btn" onclick="triggerFinale()">😜 Obviously Yes</button>
+            </div>
+        </div>
+
+        <div id="finale-screen" class="hidden">
+            <h1 class="script-font massive-text pop-in">I love you ❤️</h1>
+            <h2 class="sans-font fade-in-slow hidden" id="the-end-text">The End... or just the beginning? ✨</h2>
+        </div>
+    </section>
+
+    <footer>Made with ❤️ just for you.</footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
